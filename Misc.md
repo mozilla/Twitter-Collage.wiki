@@ -1,3 +1,4 @@
+random test with php gd
 // save the image
 // $image->setImageFileName('/servers/develop/twitter-collage/public/test.jpg');
 // $image->writeImage();
